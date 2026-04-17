@@ -1,0 +1,20 @@
+.backups/
+.bashrc
+ .cache/
+.conda/
+.condarc
+.copilot/
+.dotnet/
+.gitconfig
+.init_marker
+.metaflow/
+.miniforge/
+.ob
+.openvscode-server/
+.profile
+.ssh/
+.vscode-server/
+.vscode/
+.wget-hsts
+.cache/
+.sudo_as_admin_successful
